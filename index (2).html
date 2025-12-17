@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário Complexo de Eventos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Inscrição em Evento</h1>
+        
+        <div id="feedback-geral"></div>
+
+        <form id="cadastroForm">
+            
+            <div class="campo-grupo">
+                <label for="nome">Nome Completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" >
+                <small id="erro-nome" class="erro-msg"></small>
+            </div>
+
+            <div class="campo-grupo">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" >
+                <small id="erro-email" class="erro-msg"></small>
+            </div>
+
+            <div class="campo-grupo">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" minlength="8" placeholder="Mínimo 8 caracteres" >
+                <small id="erro-senha" class="erro-msg"></small>
+            </div>
+            
+            <div class="campo-grupo">
+                <label for="confirmar_senha">Confirmar Senha</label>
+                <input type="password" id="confirmar_senha" name="confirmar_senha" placeholder="Mínimo 8 caracteres">
+                <small id="erro-confirmar_senha" class="erro-msg"></small>
+            </div>
+
+            <div class="campo-grupo">
+                <label for="data_evento">Data Desejada para o Evento</label>
+                <input type="date" id="data_evento" name="data_evento">
+                <small id="erro-data_evento" class="erro-msg"></small>
+            </div>
+
+            <div class="campo-grupo">
+                <label for="participantes">Número de Participantes</label>
+                <input type="number" id="participantes" name="participantes" min="1" max="50" placeholder="Entre 1 e 50" >
+                <small id="erro-participantes" class="erro-msg"></small>
+            </div>
+
+            <button type="submit" id="btnSubmit">
+                Inscrever Evento
+            </button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
